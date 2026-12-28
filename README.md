@@ -34,7 +34,7 @@ python -m unittest -v
 | 연속 호출에서 방향 오차 30° → 2° | 12.0 |
 | 트랙 중앙에서 거리 0.6, 이탈 판정 | -13.0 |
 
-## 개선판의 점수 계산
+## 보상함수 계산
 
 | 항목 | 계산 방법 |
 | --- | --- |
@@ -44,4 +44,4 @@ python -m unittest -v
 | 속도 | 현재 속도를 점수에 더하고, 직선에서 가속하면 점수를 추가합니다. |
 | 트랙 이탈 | 20점을 뺍니다. |
 
-[공개된 re:Invent 2018 트랙 좌표](https://github.com/aws-deepracer-community/deepracer-race-data)로 커브 판단을 확인해 15°와 4번째로 정했습니다. 점 간격이 약 0.15m인 트랙에 맞춘 값이므로 다른 트랙에서는 간격에 맞게 조정합니다. 개선판에는 입력값 `steps`가 추가로 필요합니다.
+[공개된 re:Invent 2018 트랙 좌표](https://github.com/aws-deepracer-community/deepracer-race-data)로 커브 판단을 확인해 15°와 4번째로 정했습니다. 점 간격이 약 0.15m인 트랙에 맞춘 값이므로 다른 트랙에서는 간격에 맞게 조정합니다. 입력값 steps로 새 주행이 시작됐는지 판단합니다.
